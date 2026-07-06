@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --cream: #faf6f0;
+  --taupe: #c9b7a6;
+  --rose: #b76e79;
+  --charcoal: #333333;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background:
+    radial-gradient(circle at top left, rgba(183, 110, 121, 0.12), transparent 24%),
+    radial-gradient(circle at 80% 20%, rgba(201, 183, 166, 0.2), transparent 22%),
+    linear-gradient(180deg, #f8f2ea 0%, #faf6f0 45%, #f3ece4 100%);
+  color: var(--charcoal);
+  font-family: var(--font-sans), 'Avenir Next', 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body[data-locale='ar'] {
+  font-family: var(--font-arabic), Tahoma, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  /* Prevent iOS zoom on focus */
+  font-size: max(16px, 1em);
+}
+
+/* Restore smaller font size for inputs that explicitly use text-sm / text-xs */
+input.text-sm,
+textarea.text-sm,
+select.text-sm {
+  font-size: 0.875rem;
+}
+
+input.text-xs,
+textarea.text-xs,
+select.text-xs {
+  font-size: 0.75rem;
+}
+
+/* Prevent pull-to-refresh on overscroll-contain elements */
+[overscroll-contain='contain'] {
+  overscroll-behavior: contain;
+}
+
+::selection {
+  background: rgba(183, 110, 121, 0.2);
+}
+
+/* Safe-area inset support for notched devices */
+@supports (padding: env(safe-area-inset-bottom)) {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .pt-safe {
+    padding-top: env(safe-area-inset-top);
+  }
+}
+
+/* ─── Skeleton / shimmer loading ─────────────────────────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(201, 183, 166, 0.18) 25%,
+    rgba(201, 183, 166, 0.38) 50%,
+    rgba(201, 183, 166, 0.18) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.6s ease-in-out infinite;
+}
+

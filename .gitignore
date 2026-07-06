@@ -1,0 +1,74 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+frontend/.env
+frontend/.env.*
+backend/.env
+backend/.env.*
+
+# Frontend dependencies and build output
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+out/
+frontend/out/
+coverage/
+frontend/coverage/
+playwright-report/
+frontend/playwright-report/
+test-results/
+frontend/test-results/
+.turbo/
+frontend/.turbo/
+.cache/
+frontend/.cache/
+*.tsbuildinfo
+frontend/*.tsbuildinfo
+vite.svg
+
+# Backend Python artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pyc
+.venv/
+venv/
+env/
+backend/venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+pip-wheel-metadata/
+
+# Backend runtime data
+backend/db.sqlite3
+*.sqlite3
+backend/media/
+backend/staticfiles/
+celerybeat-schedule
+
+# Logs
+*.log
+backend/*.log
+frontend/*.log
+frontend/test.txt
